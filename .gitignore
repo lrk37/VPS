@@ -1,0 +1,17 @@
+node_modules/
+.next/
+out/
+build/
+coverage/
+.env
+.env.*
+!.env.example
+*.tsbuildinfo
+npm-debug.log*
+.DS_Store
+*.pem
+.dev-postgres/
+*.sqlite
+*.sqlite-journal
+/uploads/
+/backups/
