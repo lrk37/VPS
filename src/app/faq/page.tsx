@@ -53,7 +53,7 @@ export default function FaqPage() {
           </article>
         ))}
       </div>
-      <div className="callout">Have a question about the plan? Use the GitHub repository discussion or contact the project owner directly while a formal support channel is being established.</div>
+      <div className="callout">There is not yet an official support channel. During pre-launch, project feedback can be submitted through GitHub Issues. Do not post passwords, API keys, private customer data or other sensitive information in a public issue.</div>
     </section>
   );
 }
